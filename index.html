@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modernos e Minimalistas - Encontro Central das Tags</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="neon">
+
+  <canvas id="code-bg"></canvas>
+
+  <div id="welcome-screen" class="welcome-overlay">
+    <div class="welcome-box">
+      <div class="glitch-title" data-text="Modernos e Minimalistas">Modernos e Minimalistas</div>
+      <p class="welcome-sub">Encontro Central das Tags</p>
+      <p class="welcome-school">Colégio Estadual do Campo Irmã Ambrosia Sabatovich</p>
+      
+      <button id="btn-enter" class="pulse-btn">
+        ENTER SYSTEM ⚡
+      </button>
+    </div>
+  </div>
+
+  <div id="main-content" class="hidden-content">
+    
+    <header>
+      <div class="logo">
+        <h1 class="glow-text">&lt;Modernos<span>&Minimalistas</span>/&gt;</h1>
+      </div>
+
+      <div class="header-controls">
+        <div class="a11y-toggle">
+          <label class="switch" title="Modo seguro para fotossensibilidade">
+            <input type="checkbox" id="photosensitive-mode" onchange="togglePhotosensitiveMode(this.checked)">
+            <span class="slider round"></span>
+          </label>
+          <span class="a11y-label">🛡️ Modo Fotossensível</span>
+        </div>
+
+        <div class="theme-selector" id="theme-selector-box">
+          <span class="theme-label">🎨 Estilo:</span>
+          <button class="theme-btn theme-neon active" onclick="changeTheme('neon')" title="Cyber Neon"></button>
+          <button class="theme-btn theme-matrix" onclick="changeTheme('matrix')" title="Hacker Matrix"></button>
+          <button class="theme-btn theme-purple" onclick="changeTheme('purple')" title="Roxo Cyber"></button>
+          <button class="theme-btn theme-sunset" onclick="changeTheme('sunset')" title="Sunset Orange"></button>
+          <button class="theme-btn theme-ocean" onclick="changeTheme('ocean')" title="Ocean Blue"></button>
+          <button class="theme-btn theme-fire" onclick="changeTheme('fire')" title="Crimson Red"></button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <h2 class="section-title">Modernos e Minimalistas</h2>
+      <p class="hero-subtitle">Encontro Central das Tags</p>
+    </section>
+
+    <section class="tags-guide-section">
+      <h2 class="section-title">📖 Guia Completo de TAGs HTML</h2>
+      <p class="section-desc">Deslize para o lado para explorar as TAGs essenciais!</p>
+
+      <div class="tags-carousel-wrapper">
+        <div class="tags-grid">
+          <div class="tag-card">
+            <span class="tag-badge">&lt;html&gt;</span>
+            <h4>Raiz do Documento</h4>
+            <p>Define o início e o fim de toda a estrutura da página HTML.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;head&gt;</span>
+            <h4>Cabeçalho do Código</h4>
+            <p>Guarda metadados, títulos da aba, fontes e CSS externo.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;body&gt;</span>
+            <h4>Corpo da Página</h4>
+            <p>Contém o conteúdo visível: textos, imagens, botões e vídeos.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;h1&gt; a &lt;h6&gt;</span>
+            <h4>Títulos</h4>
+            <p>Estabelecem a hierarquia de importância dos conteúdos.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;p&gt;</span>
+            <h4>Parágrafo</h4>
+            <p>Utilizado para organizar blocos de texto corrido.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;a&gt;</span>
+            <h4>Links (Âncoras)</h4>
+            <p>Cria hiperlinks para redirecionar o usuário a outras páginas.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;img&gt;</span>
+            <h4>Imagem</h4>
+            <p>Insere imagens com o atributo <code>src="caminho"</code>.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;div&gt;</span>
+            <h4>Contêiner Bloco</h4>
+            <p>Agrupa elementos para estilização e estruturação via CSS.</p>
+          </div>
+          <div class="tag-card">
+            <span class="tag-badge">&lt;button&gt;</span>
+            <h4>Botão</h4>
+            <p>Elemento clicável que dispara ações via JavaScript.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="projects-section">
+      <h2 class="section-title">💻 Galeria de Projetos (19 Trabalhos)</h2>
+      <p class="section-desc">Deslize para os lados para ver os 2 andares de cards com perfis personalizados!</p>
+
+      <div class="horizontal-scroll-container">
+        <div class="double-deck-grid" id="projects-grid">
+          </div>
+      </div>
+    </main>
+
+    <button id="btn-back-home" class="back-home-btn" title="Voltar para a Capa">
+      🏠 Voltar à Capa
+    </button>
+
+    <footer>
+      <div class="footer-box">
+        <h3>Modernos e Minimalistas</h3>
+        <p><strong>Encontro Central das Tags</strong></p>
+        <p><strong>Desenvolvido por:</strong> Gabriel Limas Carvalho | <strong>Série:</strong> 2°B</p>
+        <p><strong>Escola:</strong> Colégio Estadual do Campo Irmã Ambrosia Sabatovich</p>
+        <span class="footer-copy">© 2026 - Todos os direitos reservados.</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="project-modal" class="modal-overlay hidden-modal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <span id="modal-title" class="modal-project-title">Projeto do Aluno</span>
+        <div class="modal-actions">
+          <a id="modal-external-link" href="#" target="_blank" class="modal-btn-ext">Abrir em nova aba ↗</a>
+          <button class="modal-close-btn" onclick="closeProjectModal()">✖ Voltar ao Hub Principal</button>
+        </div>
+      </div>
+      <iframe id="project-iframe" src="" frameborder="0"></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
